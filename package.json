@@ -1,0 +1,15 @@
+{
+  "name": "devops-cp02",
+  "version": "1.0.0",
+  "description": "Checkpoint 02 Node.js server for Azure deployment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
